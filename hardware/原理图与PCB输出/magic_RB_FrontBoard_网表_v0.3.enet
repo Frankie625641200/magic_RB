@@ -1,0 +1,652 @@
+{
+    "version": "2.0.0",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "19f47450e207418a",
+                "Designator": "J9",
+                "Device": "138379d452559d9d",
+                "LCSC Part Name": "",
+                "Supplier Part": "C136657",
+                "Manufacturer": "JST",
+                "Manufacturer Part": "SM05B-SRSS-TB(LF)(SN)",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "92eb61778ed5ab5c",
+                "3D Model": "b3f393653b084f03877d5aee94e4d735|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "CONN-SMD_SR1.00-WS-5P",
+                "3D Model Transform": "275.59,194.8815,0,0,0,0,0,-8.858,0",
+                "Pins Structure": "",
+                "Pitch": "",
+                "Mounting Type": "",
+                "Reference Series": "",
+                "Number of Pins": "",
+                "Number of Rows": "",
+                "Number of PINs Per Row": "",
+                "Row Spacing": "",
+                "Current Rating": "",
+                "Contact Material": "",
+                "Contact Plating": "",
+                "Operating Temperature": "",
+                "Voltage Rating": "",
+                "Plastic Material": "",
+                "Flame Retardant Rating": "",
+                "Supplementary Features": "",
+                "Color": "",
+                "Z-Height of the Board": "",
+                "X-Length of Bottom Edge on Board (Spacing Line)": "",
+                "Y-Width of Bottom Edge on Board": "",
+                "Name": "={Manufacturer Part}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "Note": "",
+                "Value": "",
+                "DeviceName": "SM05B-SRSS-TB(LF)(SN)",
+                "FootprintName": "CONN-SMD_SM05B-SRSS-TB-LF-SN"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "VSYS",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "IR_K",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "GND",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "IR_RX_PWR",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "IR_RX",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "7988f1bca01012c6",
+                "Designator": "R19",
+                "Device": "423444d60ec1adb3",
+                "LCSC Part Name": "",
+                "Supplier Part": "C17903",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "1206W4F100JT5E",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "fbfd562aebb913f0",
+                "3D Model": "89a1f13db2384da588040e0b3c55bf66|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R1206_L3.2-W1.6-H0.6",
+                "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+                "Type": "",
+                "Value": "",
+                "Tolerance": "",
+                "Power(Watts)": "",
+                "Voltage-Supply(Max)": "",
+                "Temperature Coefficient": "",
+                "Operating Temperature": "",
+                "Name": "={Value}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "Note": "",
+                "DeviceName": "1206W4F100JT5E",
+                "FootprintName": "R1206"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "VSYS",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "IR_A1",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "7988f1bca01012c6",
+                "Designator": "R20",
+                "Device": "423444d60ec1adb3",
+                "LCSC Part Name": "",
+                "Supplier Part": "C17903",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "1206W4F100JT5E",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "fbfd562aebb913f0",
+                "3D Model": "89a1f13db2384da588040e0b3c55bf66|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R1206_L3.2-W1.6-H0.6",
+                "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+                "Type": "",
+                "Value": "",
+                "Tolerance": "",
+                "Power(Watts)": "",
+                "Voltage-Supply(Max)": "",
+                "Temperature Coefficient": "",
+                "Operating Temperature": "",
+                "Name": "={Value}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "Note": "",
+                "DeviceName": "1206W4F100JT5E",
+                "FootprintName": "R1206"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "VSYS",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "IR_A2",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Unique ID": "gge4",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "aec67ec61d035250",
+                "Designator": "LED2",
+                "Device": "d9e9a91753030f8e",
+                "LCSC Part Name": "",
+                "Supplier Part": "C2936547",
+                "Manufacturer": "EVERLIGHT(亿光)",
+                "Manufacturer Part": "IR204C-A",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "44929ddc6cf8f944",
+                "3D Model": "cd151fe994804639bf963b38c3f05889|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "OPTO-TH_BD4.0-P2.54_IR204C-A-L",
+                "3D Model Transform": "138.30866,157.46465,0,0,0,0,-8.86,0,-196.85",
+                "Voltage - Forward(Vf)": "",
+                "Pd - Power Dissipation": "",
+                "Wavelength": "",
+                "Radiant Intensity": "",
+                "Current - DC Forward(If)": "",
+                "Voltage - DC Reverse(Vr)": "",
+                "Viewing Angle": "",
+                "Operating Temperature": "",
+                "Half wave width": "",
+                "Name": "={Manufacturer Part}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "Note": "",
+                "Value": "",
+                "DeviceName": "IR204C-A",
+                "FootprintName": "OPTO-TH_BD4.0-P2.54_IR204C-A-L"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "-",
+                    "number": "1",
+                    "net": "IR_K",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "+",
+                    "number": "2",
+                    "net": "IR_A1",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "aec67ec61d035250",
+                "Designator": "LED3",
+                "Device": "d9e9a91753030f8e",
+                "LCSC Part Name": "",
+                "Supplier Part": "C2936547",
+                "Manufacturer": "EVERLIGHT(亿光)",
+                "Manufacturer Part": "IR204C-A",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "44929ddc6cf8f944",
+                "3D Model": "cd151fe994804639bf963b38c3f05889|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "OPTO-TH_BD4.0-P2.54_IR204C-A-L",
+                "3D Model Transform": "138.30866,157.46465,0,0,0,0,-8.86,0,-196.85",
+                "Voltage - Forward(Vf)": "",
+                "Pd - Power Dissipation": "",
+                "Wavelength": "",
+                "Radiant Intensity": "",
+                "Current - DC Forward(If)": "",
+                "Voltage - DC Reverse(Vr)": "",
+                "Viewing Angle": "",
+                "Operating Temperature": "",
+                "Half wave width": "",
+                "Name": "={Manufacturer Part}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "Note": "",
+                "Value": "",
+                "DeviceName": "IR204C-A",
+                "FootprintName": "OPTO-TH_BD4.0-P2.54_IR204C-A-L"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "-",
+                    "number": "1",
+                    "net": "IR_K",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "+",
+                    "number": "2",
+                    "net": "IR_A2",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge6": {
+            "props": {
+                "Unique ID": "gge6",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Name": "={Value}",
+                "Designator": "R21",
+                "Symbol": "30abb93c303e4498",
+                "Device": "e3c9049caf43a939",
+                "LCSC Part Name": "",
+                "Supplier Part": "C25076",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0402WGF1000TCE",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "067e87bf4073a863",
+                "3D Model": "98c88bc2b9094f218f3a3e30a7012738|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+                "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+                "Type": "",
+                "Value": "",
+                "Tolerance": "",
+                "Power(Watts)": "",
+                "Voltage-Supply(Max)": "",
+                "Temperature Coefficient": "",
+                "Operating Temperature": "",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "Note": "",
+                "DeviceName": "0402WGF1000TCE",
+                "FootprintName": "R0402"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "IR_RX_PWR",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "RX_VCC",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge7": {
+            "props": {
+                "Unique ID": "gge7",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "109b41ebca1f2878",
+                "Designator": "C21",
+                "Device": "f63c07840fd96a62",
+                "LCSC Part Name": "",
+                "Supplier Part": "C19666",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL10A475KO8NNNC",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "d676abff01f31ef8",
+                "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "",
+                "Tolerance": "",
+                "Voltage Rating": "",
+                "Temperature Coefficient": "",
+                "Name": "={Value}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "Note": "",
+                "DeviceName": "CL10A475KO8NNNC",
+                "FootprintName": "C0603"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "RX_VCC",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge8": {
+            "props": {
+                "Unique ID": "gge8",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "06ebd85969ee9ca3",
+                "Designator": "C22",
+                "Device": "5190daea5587ea86",
+                "LCSC Part Name": "",
+                "Supplier Part": "C1525",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL05B104KO5NNNC",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "2b6cb1cabc9eeb9c",
+                "3D Model": "36a51122f27c49738f86b3bfa98863e0|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+                "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+                "Value": "",
+                "Tolerance": "",
+                "Voltage Rating": "",
+                "Temperature Coefficient": "",
+                "Name": "={Value}",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "Note": "",
+                "DeviceName": "CL05B104KO5NNNC",
+                "FootprintName": "C0402"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "RX_VCC",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge9": {
+            "props": {
+                "Unique ID": "gge9",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Name": "={Manufacturer Part}",
+                "Designator": "U4",
+                "Symbol": "2733978a5be6278e",
+                "Device": "9d21ac9fe8015468",
+                "LCSC Part Name": "",
+                "Supplier Part": "C2974212",
+                "Manufacturer": "VISHAY(威世)",
+                "Manufacturer Part": "TSOP75438TT",
+                "Supplier Footprint": "",
+                "JLCPCB Part Class": "",
+                "Datasheet": "",
+                "Supplier": "LCSC",
+                "Footprint": "39a3219237660085",
+                "3D Model": "de88359145044c1e8b8bfc996026b1c8|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SENSOR-SMD_4P-L6.8-W3.0-P1.27_TSMP77000TR",
+                "3D Model Transform": "271.653,122.047,0,0,0,0,0,34.606,0",
+                "Voltage - Supply": "",
+                "Current - Supply": "",
+                "Transmission Distance": "",
+                "Frequency - Center": "",
+                "Viewing Angle": "",
+                "Pd - Power Dissipation": "",
+                "Operating Temperature": "",
+                "Description": "",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I23",
+                "Note": "",
+                "Value": "",
+                "DeviceName": "TSOP75438TT",
+                "FootprintName": "SENSOR-SMD_4P-L6.8-W3.0-P1.27_TSMP77000TR"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "GND",
+                    "number": "1",
+                    "net": "GND",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "VS",
+                    "number": "2",
+                    "net": "RX_VCC",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "OUT",
+                    "number": "3",
+                    "net": "IR_RX",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "GND",
+                    "number": "4",
+                    "net": "GND",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IR_A1": {
+                "net": "IR_A1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IR_A2": {
+                "net": "IR_A2",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "RX_VCC": {
+                "net": "RX_VCC",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IR_RX_PWR": {
+                "net": "IR_RX_PWR",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IR_K": {
+                "net": "IR_K",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VSYS": {
+                "net": "VSYS",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "IR_RX": {
+                "net": "IR_RX",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {}
+}

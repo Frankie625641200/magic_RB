@@ -1,0 +1,249 @@
+{
+ "shell_id": "03d6c57b32dc0113",
+ "shell": {
+  "off": 2,
+  "height": 17.0,
+  "pcb_z": 6.5,
+  "t": 1.5,
+  "bottom": 9.0,
+  "lip": 0
+ },
+ "items": [
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    1.6,
+    1.6
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    1.6,
+    1.6
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    1.6,
+    24.4
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    1.6,
+    24.4
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    61,
+    6.8
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    61,
+    6.8
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    27.5,
+    17
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    27.5,
+    17
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    47,
+    24.5
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    47,
+    24.5
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 55,
+   "xy": [
+    36,
+    18
+   ],
+   "depth": 6.5,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "boss",
+   "layer": 54,
+   "xy": [
+    36,
+    18
+   ],
+   "depth": 8.8,
+   "t": 1.0,
+   "hole": 1.0
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "rect": [
+    41.0,
+    13.3,
+    50.0,
+    18.8
+   ],
+   "name": "J2"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "rect": [
+    44.0,
+    0.3,
+    62.0,
+    5.4
+   ],
+   "name": "J3J4"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "rect": [
+    37.6,
+    21.7,
+    44.4,
+    27.0
+   ],
+   "name": "J5"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "circle": [
+    55.5,
+    19.5,
+    3.5
+   ],
+   "name": "SW1"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "circle": [
+    53.8,
+    13.0,
+    1.5
+   ],
+   "name": "SW2"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "circle": [
+    59.0,
+    13.0,
+    1.5
+   ],
+   "name": "SW3"
+  },
+  {
+   "kind": "cut",
+   "layer": 54,
+   "depth": 3,
+   "circle": [
+    59.84,
+    23.92,
+    1.2
+   ],
+   "name": "LED1"
+  },
+  {
+   "kind": "cut",
+   "layer": 55,
+   "depth": 2.5,
+   "rect": [
+    10.8,
+    4.5,
+    19.2,
+    10.6
+   ],
+   "name": "J8 floor"
+  },
+  {
+   "kind": "cut",
+   "layer": 55,
+   "depth": 9.0,
+   "rect": [
+    23.8,
+    -3.5,
+    37.2,
+    -1.0
+   ],
+   "name": "USB-C notch"
+  }
+ ]
+}

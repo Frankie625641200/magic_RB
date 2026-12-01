@@ -1,0 +1,17 @@
+﻿bom-ref,类型,名称,版本,供应方,许可证,purl,范围(required/optional/excluded),说明
+fw-magic-rb,firmware,magic_RB wand firmware,0.0.0-planned,magic_RB project,待确认,,required,"ESP32-S3 firmware: IMU UART sampling, BLE GATT, work modes IDLE/LEARN/VALIDATE/EXECUTE; not yet written"
+sw-esp-idf,framework,ESP-IDF,TBD (pin at first build),Espressif Systems,Apache-2.0,pkg:github/espressif/esp-idf,required,"SoC SDK incl. bootloader, drivers"
+sw-freertos,library,FreeRTOS (ESP-IDF port),bundled with ESP-IDF,Amazon / Espressif,MIT,pkg:github/espressif/esp-idf#components/freertos,required,
+sw-nimble,library,Apache NimBLE (ESP-IDF component),bundled with ESP-IDF,Apache Software Foundation / Espressif,Apache-2.0,pkg:github/espressif/esp-nimble,required,BLE pairing/config/sample stream (P22)
+sw-mbedtls,library,Mbed TLS (ESP-IDF component),bundled with ESP-IDF,Trusted Firmware / Espressif,Apache-2.0,pkg:github/espressif/mbedtls,required,BLE encryption / config signing
+sw-esp-rom,firmware,ESP32-S3 ROM bootloader & ROM code,silicon rev TBD,Espressif Systems,待确认,,required,Mask ROM in ESP32-S3R8; proprietary
+fw-imu-module,firmware,Yahboom IMU module firmware,"read via cmd 0x01 (P5, G1)",Yahboom (亚博智能),待确认,,required,Closed binary on module MCU; version to be recorded per sample
+sw-tflm,library,TensorFlow Lite for Microcontrollers,TBD,Google / TensorFlow,Apache-2.0,pkg:github/tensorflow/tflite-micro,optional,"On-device NN encoder candidate (P13, P28); only if端侧推理通过评审"
+sw-esp-nn,library,ESP-NN,TBD,Espressif Systems,Apache-2.0,pkg:github/espressif/esp-nn,optional,Optimised kernels for TFLM on ESP32-S3
+app-magic-rb,application,magic_RB mobile APP,0.0.0-planned,magic_RB project,待确认,,required,"Android/iOS, BLE foreground prototype (P35); framework not selected"
+tool-sklearn,library,scikit-learn,TBD,scikit-learn developers,BSD-3-Clause,pkg:pypi/scikit-learn,excluded,Offline KNN baseline/analysis (P28); not shipped
+tool-tslearn,library,tslearn,TBD,tslearn developers,BSD-2-Clause,pkg:pypi/tslearn,excluded,Offline DTW baseline (P28); not shipped
+tool-numpy,library,NumPy,TBD,NumPy developers,BSD-3-Clause,pkg:pypi/numpy,excluded,Offline data processing
+tool-tensorflow,library,TensorFlow,TBD,Google,Apache-2.0,pkg:pypi/tensorflow,excluded,Encoder training (P13); not shipped
+ph2-home-assistant,application,Home Assistant,TBD,Open Home Foundation,Apache-2.0,pkg:github/home-assistant/core,excluded,Phase-2 bridge (P21); not in first round
+ph2-xiaomi-home,library,Xiaomi Home integration for Home Assistant,TBD,Xiaomi,待确认,pkg:github/XiaoMi/ha_xiaomi_home,excluded,Phase-2 (P21); license terms must be reviewed before use

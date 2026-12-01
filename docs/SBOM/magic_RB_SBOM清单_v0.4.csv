@@ -1,0 +1,18 @@
+﻿bom-ref,类型,名称,版本,供应方,许可证,purl,范围(required/optional/excluded),说明
+fw-magic-rb,firmware,magic_RB wand firmware,1.0.0,magic_RB project,待确认,,required,"ESP32-S3 Arduino firmware: IMU UART 100 Hz, key state machine, LED/vibration, power/deep sleep, BLE GATT + app-level pairing, RMT IR learn/send, on-device DTW gesture recognition, LittleFS gesture/IR library (03_开发/01_固件/magic_rb_fw)"
+sw-arduino-esp32,framework,Arduino core for ESP32 (arduino-esp32),3.3.10,Espressif Systems,LGPL-2.1-or-later,pkg:github/espressif/arduino-esp32@3.3.10,required,"Arduino framework; libraries used: BLE, Preferences, LittleFS, RMT HAL"
+sw-esp-idf,framework,ESP-IDF (bundled in arduino-esp32 libs),5.5.4,Espressif Systems,Apache-2.0,pkg:github/espressif/esp-idf@v5.5.4,required,"SoC SDK incl. bootloader, drivers (esp32s3-libs 3.3.10)"
+sw-freertos,library,FreeRTOS (ESP-IDF port),bundled with ESP-IDF 5.5.4,Amazon / Espressif,MIT,pkg:github/espressif/esp-idf@v5.5.4#components/freertos,required,
+sw-nimble,library,Apache NimBLE (ESP-IDF component),bundled with ESP-IDF 5.5.4,Apache Software Foundation / Espressif,Apache-2.0,pkg:github/espressif/esp-nimble,required,BLE stack used by Arduino BLE library (CONFIG_BT_NIMBLE_ENABLED=y)
+sw-littlefs,library,LittleFS (esp_littlefs),bundled with arduino-esp32 3.3.10,littlefs-project / joltwallet,BSD-3-Clause,pkg:github/joltwallet/esp_littlefs,required,Gesture and IR code storage
+sw-mbedtls,library,Mbed TLS (ESP-IDF component),bundled with ESP-IDF 5.5.4,Trusted Firmware / Espressif,Apache-2.0,pkg:github/espressif/mbedtls,required,BLE LE Secure Connections crypto
+sw-esp-rom,firmware,ESP32-S3 ROM bootloader & ROM code,silicon rev TBD,Espressif Systems,待确认,,required,Mask ROM in ESP32-S3R8; proprietary
+fw-imu-module,firmware,Yahboom IMU module firmware,read via cmd 0x80 (G1),Yahboom (亚博智能),待确认,,required,Closed binary on module MCU; version to be recorded per sample
+app-magic-rb,application,magic_RB mobile APP,1.0.0,magic_RB project,待确认,,required,"Flutter APP: pairing, gesture drawing, IR learning, demo/train/validate, gesture library (03_开发/02_APP/magic_rb_app)"
+sw-flutter,framework,Flutter SDK,3.47.7,Google,BSD-3-Clause,pkg:github/flutter/flutter@3.47.7,required,Dart 3.13.5
+sw-flutter-blue-plus,library,flutter_blue_plus,1.36.8,chipweinberger,BSD-3-Clause,pkg:pub/flutter_blue_plus@1.36.8,required,BLE client
+sw-shared-preferences,library,shared_preferences,2.5.6,Flutter team,BSD-3-Clause,pkg:pub/shared_preferences@2.5.6,required,"Local storage (token, gesture shapes, logs)"
+sw-permission-handler,library,permission_handler,11.4.0,Baseflow,MIT,pkg:pub/permission_handler@11.4.0,required,Android 12+ Bluetooth permissions
+tool-numpy,library,NumPy,dev only,NumPy developers,BSD-3-Clause,pkg:pypi/numpy,excluded,gesture_lab.py offline algorithm verification; not shipped
+tool-pyserial,library,pySerial,3.5,pySerial developers,BSD-3-Clause,pkg:pypi/pyserial@3.5,excluded,record_gestures.py data capture; not shipped
+ph2-home-assistant,application,Home Assistant,TBD,Open Home Foundation,Apache-2.0,pkg:github/home-assistant/core,excluded,Gateway path kept as interface only (Q8); not in this phase

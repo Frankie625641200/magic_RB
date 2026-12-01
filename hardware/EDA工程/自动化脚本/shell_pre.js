@@ -1,0 +1,1 @@
+const _s=await eda.sys_FileManager.getDocumentSource();const _ids=_s.split('\n').filter(l=>l.indexOf('"type":"SHELL_ENTITY"')>=0).map(l=>JSON.parse(l.split('||')[0]).id);if(_ids.length)await eda.pcb_PrimitiveRegion.delete(_ids);

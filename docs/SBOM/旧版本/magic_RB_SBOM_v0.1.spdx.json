@@ -1,0 +1,345 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "magic_RB-software-v0.1",
+  "documentNamespace": "https://magic-rb.local/spdx/5e9a0d41-c5f0-53d3-80a3-5d342b108f4f",
+  "creationInfo": {
+    "created": "2026-10-11T13:40:00Z",
+    "creators": [
+      "Organization: magic_RB project",
+      "Tool: manual-design-phase"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-fw-magic-rb",
+      "name": "magic_RB wand firmware",
+      "versionInfo": "0.0.0-planned",
+      "supplier": "Organization: magic_RB project",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; ESP32-S3 firmware: IMU UART sampling, BLE GATT, work modes IDLE/LEARN/VALIDATE/EXECUTE; not yet written",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-sw-esp-idf",
+      "name": "ESP-IDF",
+      "versionInfo": "TBD (pin at first build)",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; SoC SDK incl. bootloader, drivers",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-freertos",
+      "name": "FreeRTOS (ESP-IDF port)",
+      "versionInfo": "bundled with ESP-IDF",
+      "supplier": "Organization: Amazon / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; ",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf#components/freertos"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-nimble",
+      "name": "Apache NimBLE (ESP-IDF component)",
+      "versionInfo": "bundled with ESP-IDF",
+      "supplier": "Organization: Apache Software Foundation / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; BLE pairing/config/sample stream (P22)",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-nimble"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-mbedtls",
+      "name": "Mbed TLS (ESP-IDF component)",
+      "versionInfo": "bundled with ESP-IDF",
+      "supplier": "Organization: Trusted Firmware / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; BLE encryption / config signing",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/mbedtls"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-esp-rom",
+      "name": "ESP32-S3 ROM bootloader & ROM code",
+      "versionInfo": "silicon rev TBD",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Mask ROM in ESP32-S3R8; proprietary",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-fw-imu-module",
+      "name": "Yahboom IMU module firmware",
+      "versionInfo": "read via cmd 0x01 (P5, G1)",
+      "supplier": "Organization: Yahboom (亚博智能)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Closed binary on module MCU; version to be recorded per sample",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-sw-tflm",
+      "name": "TensorFlow Lite for Microcontrollers",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Google / TensorFlow",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=optional; On-device NN encoder candidate (P13, P28); only if端侧推理通过评审",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/tensorflow/tflite-micro"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-esp-nn",
+      "name": "ESP-NN",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=optional; Optimised kernels for TFLM on ESP32-S3",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-nn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-app-magic-rb",
+      "name": "magic_RB mobile APP",
+      "versionInfo": "0.0.0-planned",
+      "supplier": "Organization: magic_RB project",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Android/iOS, BLE foreground prototype (P35); framework not selected",
+      "primaryPackagePurpose": "APPLICATION"
+    },
+    {
+      "SPDXID": "SPDXRef-tool-sklearn",
+      "name": "scikit-learn",
+      "versionInfo": "TBD",
+      "supplier": "Organization: scikit-learn developers",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Offline KNN baseline/analysis (P28); not shipped",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/scikit-learn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-tool-tslearn",
+      "name": "tslearn",
+      "versionInfo": "TBD",
+      "supplier": "Organization: tslearn developers",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Offline DTW baseline (P28); not shipped",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/tslearn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-tool-numpy",
+      "name": "NumPy",
+      "versionInfo": "TBD",
+      "supplier": "Organization: NumPy developers",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Offline data processing",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/numpy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-tool-tensorflow",
+      "name": "TensorFlow",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Google",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Encoder training (P13); not shipped",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/tensorflow"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-ph2-home-assistant",
+      "name": "Home Assistant",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Open Home Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Phase-2 bridge (P21); not in first round",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/home-assistant/core"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-ph2-xiaomi-home",
+      "name": "Xiaomi Home integration for Home Assistant",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Xiaomi",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Phase-2 (P21); license terms must be reviewed before use",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/XiaoMi/ha_xiaomi_home"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-fw-magic-rb"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-esp-idf"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-freertos"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-nimble"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-mbedtls"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-tflm"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-esp-nn"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+name: magic_rb_app
+description: magic_RB 魔法棒 APP —— 配对、画手势、学遥控器、示范训练、手势库管理（MW-PRD-003）
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.35.0      # BLE（协议见 固件 docs/MW-FW-002_固件BLE协议.md）
+  shared_preferences: ^2.3.0      # 本地保存：配对令牌、手势形状、遥控码名称、使用记录（A-27：只存本机）
+  permission_handler: ^11.3.0     # Android 12+ 蓝牙权限
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

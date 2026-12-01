@@ -1,0 +1,365 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "magic_RB-software-v0.4",
+  "documentNamespace": "https://magic-rb.local/spdx/136d2631-be97-537e-b15d-49a56c919a71",
+  "creationInfo": {
+    "created": "2026-10-11T16:40:00Z",
+    "creators": [
+      "Organization: magic_RB project",
+      "Tool: manual-design-phase"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-fw-magic-rb",
+      "name": "magic_RB wand firmware",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: magic_RB project",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; ESP32-S3 Arduino firmware: IMU UART 100 Hz, key state machine, LED/vibration, power/deep sleep, BLE GATT + app-level pairing, RMT IR learn/send, on-device DTW gesture recognition, LittleFS gesture/IR library (03_开发/01_固件/magic_rb_fw)",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-sw-arduino-esp32",
+      "name": "Arduino core for ESP32 (arduino-esp32)",
+      "versionInfo": "3.3.10",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-2.1-or-later",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Arduino framework; libraries used: BLE, Preferences, LittleFS, RMT HAL",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/arduino-esp32@3.3.10"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-esp-idf",
+      "name": "ESP-IDF (bundled in arduino-esp32 libs)",
+      "versionInfo": "5.5.4",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; SoC SDK incl. bootloader, drivers (esp32s3-libs 3.3.10)",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@v5.5.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-freertos",
+      "name": "FreeRTOS (ESP-IDF port)",
+      "versionInfo": "bundled with ESP-IDF 5.5.4",
+      "supplier": "Organization: Amazon / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; ",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@v5.5.4#components/freertos"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-nimble",
+      "name": "Apache NimBLE (ESP-IDF component)",
+      "versionInfo": "bundled with ESP-IDF 5.5.4",
+      "supplier": "Organization: Apache Software Foundation / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; BLE stack used by Arduino BLE library (CONFIG_BT_NIMBLE_ENABLED=y)",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-nimble"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-littlefs",
+      "name": "LittleFS (esp_littlefs)",
+      "versionInfo": "bundled with arduino-esp32 3.3.10",
+      "supplier": "Organization: littlefs-project / joltwallet",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Gesture and IR code storage",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/joltwallet/esp_littlefs"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-mbedtls",
+      "name": "Mbed TLS (ESP-IDF component)",
+      "versionInfo": "bundled with ESP-IDF 5.5.4",
+      "supplier": "Organization: Trusted Firmware / Espressif",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; BLE LE Secure Connections crypto",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/mbedtls"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-esp-rom",
+      "name": "ESP32-S3 ROM bootloader & ROM code",
+      "versionInfo": "silicon rev TBD",
+      "supplier": "Organization: Espressif Systems",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Mask ROM in ESP32-S3R8; proprietary",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-fw-imu-module",
+      "name": "Yahboom IMU module firmware",
+      "versionInfo": "read via cmd 0x80 (G1)",
+      "supplier": "Organization: Yahboom (亚博智能)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Closed binary on module MCU; version to be recorded per sample",
+      "primaryPackagePurpose": "FIRMWARE"
+    },
+    {
+      "SPDXID": "SPDXRef-app-magic-rb",
+      "name": "magic_RB mobile APP",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: magic_RB project",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Flutter APP: pairing, gesture drawing, IR learning, demo/train/validate, gesture library (03_开发/02_APP/magic_rb_app)",
+      "primaryPackagePurpose": "APPLICATION"
+    },
+    {
+      "SPDXID": "SPDXRef-sw-flutter",
+      "name": "Flutter SDK",
+      "versionInfo": "3.47.7",
+      "supplier": "Organization: Google",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Dart 3.13.5",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/flutter/flutter@3.47.7"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-flutter-blue-plus",
+      "name": "flutter_blue_plus",
+      "versionInfo": "1.36.8",
+      "supplier": "Organization: chipweinberger",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; BLE client",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pub/flutter_blue_plus@1.36.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-shared-preferences",
+      "name": "shared_preferences",
+      "versionInfo": "2.5.6",
+      "supplier": "Organization: Flutter team",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Local storage (token, gesture shapes, logs)",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pub/shared_preferences@2.5.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-sw-permission-handler",
+      "name": "permission_handler",
+      "versionInfo": "11.4.0",
+      "supplier": "Organization: Baseflow",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=required; Android 12+ Bluetooth permissions",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pub/permission_handler@11.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-tool-numpy",
+      "name": "NumPy",
+      "versionInfo": "dev only",
+      "supplier": "Organization: NumPy developers",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; gesture_lab.py offline algorithm verification; not shipped",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/numpy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-tool-pyserial",
+      "name": "pySerial",
+      "versionInfo": "3.5",
+      "supplier": "Organization: pySerial developers",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; record_gestures.py data capture; not shipped",
+      "primaryPackagePurpose": "LIBRARY",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyserial@3.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-ph2-home-assistant",
+      "name": "Home Assistant",
+      "versionInfo": "TBD",
+      "supplier": "Organization: Open Home Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "scope=excluded; Gateway path kept as interface only (Q8); not in this phase",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/home-assistant/core"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-fw-magic-rb"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-arduino-esp32"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-esp-idf"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-freertos"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-nimble"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-littlefs"
+    },
+    {
+      "spdxElementId": "SPDXRef-fw-magic-rb",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-sw-mbedtls"
+    }
+  ]
+}

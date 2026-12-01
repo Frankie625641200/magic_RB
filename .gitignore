@@ -1,0 +1,9 @@
+build/
+.dart_tool/
+.idea/
+.gradle/
+Pods/
+__pycache__/
+*.FCBak
+.DS_Store
+Thumbs.db

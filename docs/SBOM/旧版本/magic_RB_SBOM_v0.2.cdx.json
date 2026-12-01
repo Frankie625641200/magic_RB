@@ -1,0 +1,1839 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3aaf7955-852b-5740-ae4b-cdc49de05f29",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-10-12T00:40:00+08:00",
+    "lifecycles": [
+      {
+        "phase": "design"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "EasyEDA Pro",
+          "version": "3.2.181"
+        }
+      ]
+    },
+    "component": {
+      "type": "device",
+      "bom-ref": "magic-rb-wand",
+      "name": "magic_RB (MagicWand home-control prototype)",
+      "version": "0.2",
+      "description": "MainBoard 62x26 + TailBoard 18x26 + FrontBoard 18x11 (IR), ESP32-S3 + 6-axis IMU module"
+    },
+    "properties": [
+      {
+        "name": "magic_rb:status",
+        "value": "design-phase SBOM: software versions not pinned; regenerate from build (esp-idf-sbom) at first firmware release"
+      },
+      {
+        "name": "magic_rb:source",
+        "value": "MagicWand_Design_Review_v04_PCB_Delivered.pptx + EDA BOM export 2026-10-11"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "firmware",
+      "bom-ref": "fw-magic-rb",
+      "name": "magic_RB wand firmware",
+      "version": "0.0.0-planned",
+      "supplier": {
+        "name": "magic_RB project"
+      },
+      "scope": "required",
+      "description": "ESP32-S3 firmware: IMU UART sampling, BLE GATT, work modes; phase 2: on-device DTW-KNN gesture recognition, RMT IR TX/RX, gesture library in flash; not yet written"
+    },
+    {
+      "type": "framework",
+      "bom-ref": "sw-esp-idf",
+      "name": "ESP-IDF",
+      "version": "TBD (pin at first build)",
+      "supplier": {
+        "name": "Espressif Systems"
+      },
+      "scope": "required",
+      "description": "SoC SDK incl. bootloader, drivers",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/espressif/esp-idf"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sw-freertos",
+      "name": "FreeRTOS (ESP-IDF port)",
+      "version": "bundled with ESP-IDF",
+      "supplier": {
+        "name": "Amazon / Espressif"
+      },
+      "scope": "required",
+      "description": "",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:github/espressif/esp-idf#components/freertos"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sw-nimble",
+      "name": "Apache NimBLE (ESP-IDF component)",
+      "version": "bundled with ESP-IDF",
+      "supplier": {
+        "name": "Apache Software Foundation / Espressif"
+      },
+      "scope": "required",
+      "description": "BLE pairing/config/sample stream (P22)",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/espressif/esp-nimble"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sw-mbedtls",
+      "name": "Mbed TLS (ESP-IDF component)",
+      "version": "bundled with ESP-IDF",
+      "supplier": {
+        "name": "Trusted Firmware / Espressif"
+      },
+      "scope": "required",
+      "description": "BLE encryption / config signing",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/espressif/mbedtls"
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "sw-esp-rom",
+      "name": "ESP32-S3 ROM bootloader & ROM code",
+      "version": "silicon rev TBD",
+      "supplier": {
+        "name": "Espressif Systems"
+      },
+      "scope": "required",
+      "description": "Mask ROM in ESP32-S3R8; proprietary"
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "fw-imu-module",
+      "name": "Yahboom IMU module firmware",
+      "version": "read via cmd 0x01 (P5, G1)",
+      "supplier": {
+        "name": "Yahboom (亚博智能)"
+      },
+      "scope": "required",
+      "description": "Closed binary on module MCU; version to be recorded per sample"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sw-tflm",
+      "name": "TensorFlow Lite for Microcontrollers",
+      "version": "TBD",
+      "supplier": {
+        "name": "Google / TensorFlow"
+      },
+      "scope": "optional",
+      "description": "On-device NN encoder candidate (P13, P28); only if端侧推理通过评审",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/tensorflow/tflite-micro"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sw-esp-nn",
+      "name": "ESP-NN",
+      "version": "TBD",
+      "supplier": {
+        "name": "Espressif Systems"
+      },
+      "scope": "optional",
+      "description": "Optimised kernels for TFLM on ESP32-S3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/espressif/esp-nn"
+    },
+    {
+      "type": "application",
+      "bom-ref": "app-magic-rb",
+      "name": "magic_RB mobile APP",
+      "version": "0.0.0-planned",
+      "supplier": {
+        "name": "magic_RB project"
+      },
+      "scope": "required",
+      "description": "Android/iOS, BLE foreground prototype (P35); framework not selected"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tool-sklearn",
+      "name": "scikit-learn",
+      "version": "TBD",
+      "supplier": {
+        "name": "scikit-learn developers"
+      },
+      "scope": "excluded",
+      "description": "Offline KNN baseline/analysis (P28); not shipped",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/scikit-learn"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tool-tslearn",
+      "name": "tslearn",
+      "version": "TBD",
+      "supplier": {
+        "name": "tslearn developers"
+      },
+      "scope": "excluded",
+      "description": "Offline DTW baseline (P28); not shipped",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/tslearn"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tool-numpy",
+      "name": "NumPy",
+      "version": "TBD",
+      "supplier": {
+        "name": "NumPy developers"
+      },
+      "scope": "excluded",
+      "description": "Offline data processing",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/numpy"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tool-tensorflow",
+      "name": "TensorFlow",
+      "version": "TBD",
+      "supplier": {
+        "name": "Google"
+      },
+      "scope": "excluded",
+      "description": "Encoder training (P13); not shipped",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/tensorflow"
+    },
+    {
+      "type": "application",
+      "bom-ref": "ph2-home-assistant",
+      "name": "Home Assistant",
+      "version": "TBD",
+      "supplier": {
+        "name": "Open Home Foundation"
+      },
+      "scope": "excluded",
+      "description": "Phase-2 bridge (P21); not in first round",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/home-assistant/core"
+    },
+    {
+      "type": "library",
+      "bom-ref": "ph2-xiaomi-home",
+      "name": "Xiaomi Home integration for Home Assistant",
+      "version": "TBD",
+      "supplier": {
+        "name": "Xiaomi"
+      },
+      "scope": "excluded",
+      "description": "Phase-2 (P21); license terms must be reviewed before use",
+      "purl": "pkg:github/XiaoMi/ha_xiaomi_home"
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C1",
+      "name": "CL21A106KAYNNNE",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C1,C2 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C1,C2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0805"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C15850"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C3",
+      "name": "CL21A226MAQNNNE",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C3,C4,C5,C20 x4 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C3,C4,C5,C20"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "4"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0805"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C45783"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C6",
+      "name": "GRM188R61E106KA73D",
+      "supplier": {
+        "name": "muRata(村田)"
+      },
+      "description": "MainBoard C6,C7 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C6,C7"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0603"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C344022"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C8",
+      "name": "CL10A106KP8NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C8,C9 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C8,C9"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0603"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C19702"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C10",
+      "name": "CL10A106KP8NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C10 x1 10uF",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C10"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0603"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C19702"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C11",
+      "name": "CL10A105KB8NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C11 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C11"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0603"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C15849"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C12",
+      "name": "CL05B104KO5NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C12,C13,C14,C16,C17,C19,C23 x7 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C12,C13,C14,C16,C17,C19,C23"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "7"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C1525"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-C15",
+      "name": "CL05B104KO5NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "MainBoard C15,C18 x2 100nF",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C15,C18"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C1525"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-D1",
+      "name": "USBLC6-2SC6",
+      "supplier": {
+        "name": "UMW(友台半导体)"
+      },
+      "description": "MainBoard D1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "D1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2687116"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-D3",
+      "name": "B5819W SL",
+      "supplier": {
+        "name": "CJ(江苏长电/长晶)"
+      },
+      "description": "MainBoard D3,D4 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "D3,D4"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SOD-123_L2.7-W1.6-LS3.7-RD-1"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C8598"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-J2",
+      "name": "B3B-PH-K-S(LF)(SN)",
+      "supplier": {
+        "name": "JST"
+      },
+      "description": "MainBoard J2 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-TH_B3B-PH-K-S"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C131339"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-J3",
+      "name": "B4B-PH-K-S(LF)(SN)",
+      "supplier": {
+        "name": "unknown"
+      },
+      "description": "MainBoard J3 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J3"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-TH_B4B-PH-K-S-LF-SN"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C160257"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-J4",
+      "name": "B2B-PH-K-S",
+      "supplier": {
+        "name": "JST"
+      },
+      "description": "MainBoard J4,J5 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J4,J5"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-TH_B2B-PH-K-S"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C20504437"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-J8",
+      "name": "SM05B-SRSS-TB(LF)(SN)",
+      "supplier": {
+        "name": "JST"
+      },
+      "description": "MainBoard J8 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J8"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-SMD_SM05B-SRSS-TB-LF-SN"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C136657"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-J10",
+      "name": "TYPE-C-31-M-12",
+      "supplier": {
+        "name": "韩国韩荣"
+      },
+      "description": "MainBoard J10 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J10"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "USB-C_SMD-TYPE-C-31-M-12_1"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C165948"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-L1",
+      "name": "XFL4020-152MEC",
+      "supplier": {
+        "name": "Coilcraft(线艺)"
+      },
+      "description": "MainBoard L1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "L1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "IND-SMD_L4.0-W4.0-A"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C3033018"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-LED1",
+      "name": "19-237/R6GHBHC-A01/2T",
+      "supplier": {
+        "name": "EVERLIGHT(亿光)"
+      },
+      "description": "MainBoard LED1 x1 RGB CA",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "LED1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "LED-ARRAY-SMD_4P-L1.6-W1.6-BL_1"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C60105"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-M1",
+      "name": "LCM1027A2445F",
+      "supplier": {
+        "name": "LEADER(立得)"
+      },
+      "description": "MainBoard M1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "M1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "VIBRATING-MOTOR-SMD_WELDING"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2759984"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-NTC1",
+      "name": "MF52A103J3435",
+      "supplier": {
+        "name": "SURGING(绍鑫)"
+      },
+      "description": "MainBoard NTC1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "NTC1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "RES-TH_L2.5-W2.5-P1.70-D0.3"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C5439713"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-Q1",
+      "name": "AO3400A",
+      "supplier": {
+        "name": "AOS"
+      },
+      "description": "MainBoard Q1,Q2 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "Q1,Q2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C20917"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R3",
+      "name": "0402WGF3601TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R3 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R3"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25891"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R4",
+      "name": "0402WGF3301TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R4 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R4"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25890"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R5",
+      "name": "0402WGF4703TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R5 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R5"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25790"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R6",
+      "name": "0402WGF1503TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R6 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R6"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25755"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R7",
+      "name": "0402WGF1002TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R7 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R7"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25744"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R8",
+      "name": "0402WGF1001TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R8,R9,R10 x3 1kΩ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R8,R9,R10"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "3"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C11702"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R11",
+      "name": "0402WGF1000TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R11 x1 100Ω",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R11"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25076"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R12",
+      "name": "0402WGF1003TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R12 x1 100kΩ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R12"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25741"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R13",
+      "name": "0402WGF1003TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R13,R14,R18 x3 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R13,R14,R18"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "3"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25741"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R15",
+      "name": "0402WGF0000TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R15,R16 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R15,R16"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C17168"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R17",
+      "name": "0402WGF1000TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R17 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R17"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25076"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-R22",
+      "name": "0402WGF5101TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "MainBoard R22,R23 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R22,R23"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25905"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-SW1",
+      "name": "TS-1102S-C-C-B",
+      "supplier": {
+        "name": "XKB Connection(中国星坤)"
+      },
+      "description": "MainBoard SW1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "SW1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "KEY-SMD_4P-L6.0-W6.0-P4.50-LS8.6"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C381039"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-SW2",
+      "name": "TS1101S-3x6x4.5",
+      "supplier": {
+        "name": "CAX(创都)"
+      },
+      "description": "MainBoard SW2,SW3 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "SW2,SW3"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SW-SMD_L6.0-W3.6-LS8.0_TS1101S-3X6X5.0"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C51927176"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-U1",
+      "name": "ESP32-S3-WROOM-1-N8R8",
+      "supplier": {
+        "name": "ESPRESSIF(乐鑫)"
+      },
+      "description": "MainBoard U1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "U1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "WIRELM-SMD_ESP32-S3-WROOM-1"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2913201"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-U2",
+      "name": "BQ24074RGTR",
+      "supplier": {
+        "name": "TI(德州仪器)"
+      },
+      "description": "MainBoard U2 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "U2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "QFN-16_L3.0-W3.0-P0.50-TL-EP1.7"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C54313"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-MainBoard-U3",
+      "name": "TPS63070RNMR",
+      "supplier": {
+        "name": "TI(德州仪器)"
+      },
+      "description": "MainBoard U3 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "U3"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "VQFN-15_L3.0-W2.5-P0.50-BL"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C109322"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "MainBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-TailBoard-D2",
+      "name": "SMF5.0A",
+      "supplier": {
+        "name": "GOODWORK(固得沃克)"
+      },
+      "description": "TailBoard D2 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "D2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SOD-123FL_L2.8-W1.7-LS3.6-RD"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2980403"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "TailBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-TailBoard-J1",
+      "name": "TYPE-C-31-M-12",
+      "supplier": {
+        "name": "韩国韩荣"
+      },
+      "description": "TailBoard J1 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J1"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "USB-C_SMD-TYPE-C-31-M-12_1"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C165948"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "TailBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-TailBoard-J6",
+      "name": "B2B-PH-K-S",
+      "supplier": {
+        "name": "JST"
+      },
+      "description": "TailBoard J6 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J6"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-TH_B2B-PH-K-S"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C20504437"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "TailBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-TailBoard-R1",
+      "name": "0402WGF5101TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "TailBoard R1,R2 x2 5.1kΩ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R1,R2"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25905"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "TailBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-C21",
+      "name": "CL10A475KO8NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "FrontBoard C21 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C21"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0603"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C19666"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-C22",
+      "name": "CL05B104KO5NNNC",
+      "supplier": {
+        "name": "SAMSUNG(三星)"
+      },
+      "description": "FrontBoard C22 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "C22"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "C0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C1525"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-J9",
+      "name": "SM05B-SRSS-TB(LF)(SN)",
+      "supplier": {
+        "name": "JST"
+      },
+      "description": "FrontBoard J9 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "J9"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "CONN-SMD_SM05B-SRSS-TB-LF-SN"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C136657"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-LED2",
+      "name": "IR204C-A",
+      "supplier": {
+        "name": "EVERLIGHT(亿光)"
+      },
+      "description": "FrontBoard LED2,LED3 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "LED2,LED3"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "OPTO-TH_BD4.0-P2.54_IR204C-A-L"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2936547"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-R19",
+      "name": "1206W4F100JT5E",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "FrontBoard R19,R20 x2 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R19,R20"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "2"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R1206"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C17903"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-R21",
+      "name": "0402WGF1000TCE",
+      "supplier": {
+        "name": "UNI-ROYAL(厚声)"
+      },
+      "description": "FrontBoard R21 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "R21"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "R0402"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C25076"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-FrontBoard-U4",
+      "name": "TSOP75438TT",
+      "supplier": {
+        "name": "VISHAY(威世)"
+      },
+      "description": "FrontBoard U4 x1 ",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "U4"
+        },
+        {
+          "name": "magic_rb:quantity",
+          "value": "1"
+        },
+        {
+          "name": "magic_rb:footprint",
+          "value": "SENSOR-SMD_4P-L6.8-W3.0-P1.27_TSMP77000TR"
+        },
+        {
+          "name": "magic_rb:lcsc",
+          "value": "C2974212"
+        },
+        {
+          "name": "magic_rb:board",
+          "value": "FrontBoard"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "hw-IMU1",
+      "name": "Yahboom 6-axis IMU module (高精度IMU姿态传感器-六轴版)",
+      "supplier": {
+        "name": "Yahboom (亚博智能)"
+      },
+      "description": "Complete IMU module, onboard 32-bit 72MHz MCU, UART 115200 / IIC 0x23",
+      "properties": [
+        {
+          "name": "magic_rb:designator",
+          "value": "IMU1"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "magic-rb-wand",
+      "dependsOn": [
+        "fw-magic-rb",
+        "hw-MainBoard-U1",
+        "hw-IMU1",
+        "fw-imu-module",
+        "app-magic-rb"
+      ]
+    },
+    {
+      "ref": "fw-magic-rb",
+      "dependsOn": [
+        "sw-esp-idf",
+        "sw-freertos",
+        "sw-nimble",
+        "sw-mbedtls",
+        "sw-tflm",
+        "sw-esp-nn"
+      ]
+    },
+    {
+      "ref": "sw-esp-idf",
+      "dependsOn": [
+        "sw-esp-rom"
+      ]
+    }
+  ]
+}
